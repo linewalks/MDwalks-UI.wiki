@@ -9,7 +9,7 @@ React.Children.forEach(this.props.children, (child, index) => {
 })
 ```
 
-## child.type.displayName 를 styled.div 처럼 오면
+## child.type.displayName 가 styled.div 처럼 원하는 값으로 오지 않으면
 styled 로 만들어서 이다. 이럴때는
 ```
 const Tag = styled.div``
