@@ -2,7 +2,7 @@
 - enzyme-adapter-react-16.3 사용 이유
   - shallow(<Component />).instance() 로 Component 의 내부 함수나 property 를 접근하지 못 해서
 ```
-"devDependencies": {
+"dependencies": {
   ...
   "enzyme": "^3.10.0",
   "enzyme-adapter-react-16": "^1.14.0",
