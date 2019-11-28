@@ -1,3 +1,4 @@
+# Component 스타일 커스텀 하기
 `<Table>` 의 스타일을 수정해야 한다면 하나의 styled Tag 를 생성하여 감싸서 디자인을 적용 한다
 1. styled Tag 생성
 2. styled Tag 로 감싸기
