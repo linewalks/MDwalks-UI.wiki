@@ -1,3 +1,6 @@
+Unit Testing React, D3 with Enzyme and Jest - Medium
+## enzyme 사용 시 d3 node 의 attribute Test 예시
+
 샘플 코드
 ~~~~
 import React, { configure } from 'react';
