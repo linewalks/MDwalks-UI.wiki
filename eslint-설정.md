@@ -1,3 +1,5 @@
+***visual studio 의 extension 인 eslint 설치하면 열러있는 파일에 대해 eslint 가 적용된다***
+
 **package.json 에 추가**
 - ./src/는 폴더 구조에 맞게 수정
 ```
