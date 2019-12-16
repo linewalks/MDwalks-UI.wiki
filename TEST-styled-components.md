@@ -32,6 +32,4 @@ const toHaveStyleRules = (component, property, options) => {
 ```
 
 keyframe 을 체크하는 방법은 찾지 못 했다
-
-extends 으로 만들면 좋을 듯 하다
-https://jest-bot.github.io/jest/docs/expect.html#expectextendmatchers
+extends 으로 만들면 좋을 듯 하다 [참고 문서](https://jest-bot.github.io/jest/docs/expect.html#expectextendmatchers)
