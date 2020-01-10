@@ -56,7 +56,12 @@ wrapper의 children 는 아래처럼되어 있다
 displayName 를 key 로 찾게 함수를 만들어 보았다
 ```
 const match = (props, Tag) => props.type && props.type.displayName === Tag.displayName
-const findReChartTag = (root, Tag) => _.find(root, (props) => match(props, Tag))
+const findReChartTag = (root, Tag) => (
+  _.chain(root)
+    .flatMapDeep()
+    .find((props) => match(props, Tag))
+    .value()
+)
 
 findReChartTag(wrapper, Bar) // find 로 처음으로 매칭되는 Component 를 반환한다
 ```
