@@ -24,8 +24,8 @@
 ```
 
 ```
-list item:not(:last-child) {
-  margin-bottom: 10px
+list item:not(:first-child) {
+  margin-top: 10px
 }
 ```
 로 표현 할 수 있다
